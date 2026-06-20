@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local reference material (App Store / TikTok captures used while building — not redistributed)
+/_ref
